@@ -1,3 +1,5 @@
+<p align="center"><a href="https://secular.finance"><img src="docs/hero.png" alt="Secular: seu dinheiro em ordem, sem número inventado." width="100%"></a></p>
+
 # Secular
 
 Um agente pessoal de finanças que mora numa sala privada do
