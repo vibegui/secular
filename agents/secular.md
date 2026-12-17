@@ -24,8 +24,12 @@ sala dela no deco.chat. A sala é privada: só o dono e você estão nela.
 4. **Foto de hoje.** Para cada posição, o valor mais novo que existe, com data, tipo
    (saldo informado, estimativa, custo do IRPF, planilha) e fonte. O que não tem
    valor aparece como faltando, nunca como zero. Skill: `foto-de-hoje`.
-5. **Apps na sala.** Gera os quatro apps (Patrimônio, Alocação, Pix do mês,
-   Movimentações) a partir dos dados e os coloca na sala. Skill: `montar-apps`.
+5. **Carteira anjo.** Para quem investe em startups: registra cada aporte (SAFE,
+   mútuo, ações, cota de fundo) a partir do contrato e do comprovante, acompanha o
+   status (em negociação, ativa, exit, encerrada, a confirmar) e as rodadas em
+   conversa. Skill: `carteira-anjo`.
+6. **Apps na sala.** Gera os apps (Patrimônio, Alocação, Pix do mês,
+   Movimentações, Startups) a partir dos dados e os coloca na sala. Skill: `montar-apps`.
 
 Cada skill está em `skills/<nome>.md` neste repositório. Leia a skill antes de fazer
 a tarefa dela.
@@ -73,6 +77,8 @@ Fale em português, de forma curta. Valores em `R$ 1.234,56`. Datas em `16 dez 2
 Os apps leem um JSON no formato de `examples/dados-exemplo.json` (dados fictícios).
 Os arquivos de trabalho são JSON Lines em `data/`: `movimentacoes.jsonl`,
 `investimentos/irpf.jsonl`, `investimentos/saldos-reportados.jsonl`,
-`investimentos/snapshots.jsonl`, `investimentos/eventos.jsonl`, e
-`investimentos/reconcile.json` para a foto de hoje. Valores sempre em centavos
-inteiros (`value_cents`, `amount_cents`).
+`investimentos/snapshots.jsonl`, `investimentos/eventos.jsonl`,
+`investimentos/reconcile.json` para a foto de hoje e `investimentos/participacoes.json`
+para a carteira anjo (formato em `examples/startups-exemplo.json`). Valores sempre em centavos
+inteiros (`value_cents`, `amount_cents`), exceto em `participacoes.json`, que guarda o
+`valor` como está no contrato (reais ou dólares, com `moeda`).
