@@ -1,0 +1,641 @@
+{
+  "_aviso": "DADOS FICTÍCIOS. Nomes e valores inventados (Banco Exemplo, Corretora Fictícia...), só para mostrar o formato que os apps do Secular leem. Nenhum dado real.",
+  "built": "2026-12-01",
+  "meta": {
+    "badge": "dados de exemplo",
+    "sheet": "planilha de exemplo",
+    "irpfNote": "Valores fictícios, só para mostrar o formato.",
+    "notIncluded": "Dados inventados para demonstração."
+  },
+  "foto": {
+    "date": "2026-12-01",
+    "missing": [
+      "Cartão Exemplo · conta"
+    ],
+    "closed": [
+      "Fundo Antigo (exemplo)"
+    ],
+    "positions": [
+      {
+        "name": "Banco Exemplo · conta corrente",
+        "group": "Bancos",
+        "status": "recente",
+        "kind": "reportado",
+        "date": "2026-11-28",
+        "brl": 1450000,
+        "usd": null,
+        "src": "saldo informado no chat"
+      },
+      {
+        "name": "Banco Exemplo · CDB",
+        "group": "Bancos",
+        "status": "recente",
+        "kind": "reportado",
+        "date": "2026-11-28",
+        "brl": 6100000,
+        "usd": null,
+        "src": "saldo informado no chat"
+      },
+      {
+        "name": "Corretora Fictícia · Fundo DI",
+        "group": "Investimentos",
+        "status": "recente",
+        "kind": "reportado",
+        "date": "2026-11-25",
+        "brl": 9600000,
+        "usd": null,
+        "src": "extrato enviado no chat"
+      },
+      {
+        "name": "Exchange Imaginária · dólar",
+        "group": "Investimentos",
+        "status": "recente",
+        "kind": "reportado",
+        "date": "2026-11-25",
+        "brl": 2700000,
+        "usd": 505000,
+        "src": "saldo informado no chat × PTAX"
+      },
+      {
+        "name": "Apartamento (exemplo)",
+        "group": "Imóveis",
+        "status": "recente",
+        "kind": "estimativa",
+        "date": "2026-11-20",
+        "brl": 60000000,
+        "usd": null,
+        "src": "avaliação própria"
+      },
+      {
+        "name": "Carro (exemplo)",
+        "group": "Veículos",
+        "status": "recente",
+        "kind": "estimativa",
+        "date": "2026-11-20",
+        "brl": 8000000,
+        "usd": null,
+        "src": "avaliação própria"
+      },
+      {
+        "name": "Corretora Fictícia · Tesouro",
+        "group": "Investimentos",
+        "status": "irpf",
+        "kind": "custo",
+        "date": "2025-12-31",
+        "brl": 3500000,
+        "usd": null,
+        "src": "IRPF, bens em 31/12/2025"
+      },
+      {
+        "name": "Startup Exemplo · SAFE",
+        "group": "Participações",
+        "status": "irpf",
+        "kind": "custo",
+        "date": "2025-12-31",
+        "brl": 2000000,
+        "usd": null,
+        "src": "IRPF, bens em 31/12/2025"
+      },
+      {
+        "name": "Cooperativa Modelo · conta",
+        "group": "Bancos",
+        "status": "planilha",
+        "kind": "mercado",
+        "date": "2026-09-30",
+        "brl": 505000,
+        "usd": null,
+        "src": "planilha de exemplo"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "exemplo-cc",
+      "name": "Conta corrente",
+      "institution": "Banco Exemplo",
+      "currency": "BRL"
+    },
+    {
+      "id": "exemplo-cdb",
+      "name": "CDB",
+      "institution": "Banco Exemplo",
+      "currency": "BRL"
+    },
+    {
+      "id": "ficticia-fundo",
+      "name": "Fundo DI",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL"
+    },
+    {
+      "id": "ficticia-tesouro",
+      "name": "Tesouro",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL"
+    },
+    {
+      "id": "imaginaria-usd",
+      "name": "Conta em dólar",
+      "institution": "Exchange Imaginária",
+      "currency": "USD"
+    }
+  ],
+  "snapshots": [
+    {
+      "date": "2025-06-30",
+      "account": "exemplo-cc",
+      "institution": "Banco Exemplo",
+      "currency": "BRL",
+      "value_cents": 1025000,
+      "value_brl_cents": 1025000,
+      "fx": null
+    },
+    {
+      "date": "2025-06-30",
+      "account": "exemplo-cdb",
+      "institution": "Banco Exemplo",
+      "currency": "BRL",
+      "value_cents": 5025000,
+      "value_brl_cents": 5025000,
+      "fx": null
+    },
+    {
+      "date": "2025-06-30",
+      "account": "ficticia-fundo",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL",
+      "value_cents": 8000000,
+      "value_brl_cents": 8000000,
+      "fx": null
+    },
+    {
+      "date": "2025-06-30",
+      "account": "ficticia-tesouro",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL",
+      "value_cents": 3000000,
+      "value_brl_cents": 3000000,
+      "fx": null
+    },
+    {
+      "date": "2025-06-30",
+      "account": "imaginaria-usd",
+      "institution": "Exchange Imaginária",
+      "currency": "USD",
+      "value_cents": 400000,
+      "value_brl_cents": 2200000,
+      "fx": 5.5
+    },
+    {
+      "date": "2025-09-30",
+      "account": "exemplo-cc",
+      "institution": "Banco Exemplo",
+      "currency": "BRL",
+      "value_cents": 1200000,
+      "value_brl_cents": 1200000,
+      "fx": null
+    },
+    {
+      "date": "2025-09-30",
+      "account": "exemplo-cdb",
+      "institution": "Banco Exemplo",
+      "currency": "BRL",
+      "value_cents": 5200000,
+      "value_brl_cents": 5200000,
+      "fx": null
+    },
+    {
+      "date": "2025-09-30",
+      "account": "ficticia-fundo",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL",
+      "value_cents": 8200000,
+      "value_brl_cents": 8200000,
+      "fx": null
+    },
+    {
+      "date": "2025-09-30",
+      "account": "ficticia-tesouro",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL",
+      "value_cents": 3200000,
+      "value_brl_cents": 3200000,
+      "fx": null
+    },
+    {
+      "date": "2025-09-30",
+      "account": "imaginaria-usd",
+      "institution": "Exchange Imaginária",
+      "currency": "USD",
+      "value_cents": 400000,
+      "value_brl_cents": 2160000,
+      "fx": 5.4
+    },
+    {
+      "date": "2025-12-31",
+      "account": "exemplo-cc",
+      "institution": "Banco Exemplo",
+      "currency": "BRL",
+      "value_cents": 800000,
+      "value_brl_cents": 800000,
+      "fx": null
+    },
+    {
+      "date": "2025-12-31",
+      "account": "exemplo-cdb",
+      "institution": "Banco Exemplo",
+      "currency": "BRL",
+      "value_cents": 5425000,
+      "value_brl_cents": 5425000,
+      "fx": null
+    },
+    {
+      "date": "2025-12-31",
+      "account": "ficticia-fundo",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL",
+      "value_cents": 8600000,
+      "value_brl_cents": 8600000,
+      "fx": null
+    },
+    {
+      "date": "2025-12-31",
+      "account": "ficticia-tesouro",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL",
+      "value_cents": 3425000,
+      "value_brl_cents": 3425000,
+      "fx": null
+    },
+    {
+      "date": "2025-12-31",
+      "account": "imaginaria-usd",
+      "institution": "Exchange Imaginária",
+      "currency": "USD",
+      "value_cents": 450000,
+      "value_brl_cents": 2520000,
+      "fx": 5.6
+    },
+    {
+      "date": "2026-03-31",
+      "account": "exemplo-cc",
+      "institution": "Banco Exemplo",
+      "currency": "BRL",
+      "value_cents": 1600000,
+      "value_brl_cents": 1600000,
+      "fx": null
+    },
+    {
+      "date": "2026-03-31",
+      "account": "exemplo-cdb",
+      "institution": "Banco Exemplo",
+      "currency": "BRL",
+      "value_cents": 5600000,
+      "value_brl_cents": 5600000,
+      "fx": null
+    },
+    {
+      "date": "2026-03-31",
+      "account": "ficticia-fundo",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL",
+      "value_cents": 8700000,
+      "value_brl_cents": 8700000,
+      "fx": null
+    },
+    {
+      "date": "2026-03-31",
+      "account": "ficticia-tesouro",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL",
+      "value_cents": 3600000,
+      "value_brl_cents": 3600000,
+      "fx": null
+    },
+    {
+      "date": "2026-03-31",
+      "account": "imaginaria-usd",
+      "institution": "Exchange Imaginária",
+      "currency": "USD",
+      "value_cents": 450000,
+      "value_brl_cents": 2385000,
+      "fx": 5.3
+    },
+    {
+      "date": "2026-06-30",
+      "account": "exemplo-cc",
+      "institution": "Banco Exemplo",
+      "currency": "BRL",
+      "value_cents": 1100000,
+      "value_brl_cents": 1100000,
+      "fx": null
+    },
+    {
+      "date": "2026-06-30",
+      "account": "exemplo-cdb",
+      "institution": "Banco Exemplo",
+      "currency": "BRL",
+      "value_cents": 5825000,
+      "value_brl_cents": 5825000,
+      "fx": null
+    },
+    {
+      "date": "2026-06-30",
+      "account": "ficticia-fundo",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL",
+      "value_cents": 9000000,
+      "value_brl_cents": 9000000,
+      "fx": null
+    },
+    {
+      "date": "2026-06-30",
+      "account": "ficticia-tesouro",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL",
+      "value_cents": 3800000,
+      "value_brl_cents": 3800000,
+      "fx": null
+    },
+    {
+      "date": "2026-06-30",
+      "account": "imaginaria-usd",
+      "institution": "Exchange Imaginária",
+      "currency": "USD",
+      "value_cents": 505000,
+      "value_brl_cents": 2626000,
+      "fx": 5.2
+    },
+    {
+      "date": "2026-09-30",
+      "account": "exemplo-cc",
+      "institution": "Banco Exemplo",
+      "currency": "BRL",
+      "value_cents": 1400000,
+      "value_brl_cents": 1400000,
+      "fx": null
+    },
+    {
+      "date": "2026-09-30",
+      "account": "exemplo-cdb",
+      "institution": "Banco Exemplo",
+      "currency": "BRL",
+      "value_cents": 6025000,
+      "value_brl_cents": 6025000,
+      "fx": null
+    },
+    {
+      "date": "2026-09-30",
+      "account": "ficticia-fundo",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL",
+      "value_cents": 9500000,
+      "value_brl_cents": 9500000,
+      "fx": null
+    },
+    {
+      "date": "2026-09-30",
+      "account": "ficticia-tesouro",
+      "institution": "Corretora Fictícia",
+      "currency": "BRL",
+      "value_cents": 4000000,
+      "value_brl_cents": 4000000,
+      "fx": null
+    },
+    {
+      "date": "2026-09-30",
+      "account": "imaginaria-usd",
+      "institution": "Exchange Imaginária",
+      "currency": "USD",
+      "value_cents": 505000,
+      "value_brl_cents": 2777500,
+      "fx": 5.5
+    }
+  ],
+  "eventos": [
+    {
+      "date_expected": "2027-03-31",
+      "asset": "Startup Exemplo",
+      "kind": "venda de participação",
+      "amount_cents": 5025000,
+      "amount_usd_cents": null,
+      "escrow_cents": 505000,
+      "basis": "contrato fictício: parcela única, 10% retidos",
+      "src": "EXEMPLO · contrato fictício"
+    }
+  ],
+  "irpf": {
+    "totals": [
+      {
+        "date": "2021-12-31",
+        "cents": 40000000,
+        "src": "IRPF-2022-2021"
+      },
+      {
+        "date": "2022-12-31",
+        "cents": 45000000,
+        "src": "IRPF-2023-2022"
+      },
+      {
+        "date": "2023-12-31",
+        "cents": 52000000,
+        "src": "IRPF-2024-2023"
+      },
+      {
+        "date": "2024-12-31",
+        "cents": 60000000,
+        "src": "IRPF-2025-2024"
+      },
+      {
+        "date": "2025-12-31",
+        "cents": 68025000,
+        "src": "IRPF-2026-2025"
+      }
+    ],
+    "latest": "2025-12-31",
+    "byCategory": [
+      {
+        "k": "Imóveis",
+        "v": 40000000
+      },
+      {
+        "k": "Fundos",
+        "v": 12000000
+      },
+      {
+        "k": "Aplicações",
+        "v": 7000000
+      },
+      {
+        "k": "Veículos",
+        "v": 5025000
+      },
+      {
+        "k": "Participações societárias",
+        "v": 2000000
+      },
+      {
+        "k": "Contas e depósitos",
+        "v": 2000000
+      }
+    ]
+  },
+  "fx": {
+    "2025-06-30": 5.5,
+    "2025-09-30": 5.4,
+    "2025-12-31": 5.6,
+    "2026-03-31": 5.3,
+    "2026-06-30": 5.2,
+    "2026-09-30": 5.5
+  },
+  "sheetTotals": {
+    "2025-06-30": 19250000,
+    "2025-09-30": 19960000,
+    "2025-12-31": 20770000,
+    "2026-03-31": 21885000,
+    "2026-06-30": 22351000,
+    "2026-09-30": 23702500
+  },
+  "pix": [
+    {
+      "date": "2026-11-27",
+      "payee": "Corretora Fictícia",
+      "amount_cents": 305000,
+      "category": "investimentos",
+      "chat": ""
+    },
+    {
+      "date": "2026-11-21",
+      "payee": "Loja Imaginária",
+      "amount_cents": 45000,
+      "category": "compras",
+      "chat": ""
+    },
+    {
+      "date": "2026-11-16",
+      "payee": "Jardineiro Sicrano",
+      "amount_cents": 35000,
+      "category": "servicos",
+      "chat": "Casa"
+    },
+    {
+      "date": "2026-11-13",
+      "payee": "Mercado Exemplo",
+      "amount_cents": 80000,
+      "category": "alimentacao",
+      "chat": ""
+    },
+    {
+      "date": "2026-11-08",
+      "payee": "Clínica Fictícia",
+      "amount_cents": 60000,
+      "category": "saude",
+      "chat": ""
+    },
+    {
+      "date": "2026-11-05",
+      "payee": "Escola Modelo",
+      "amount_cents": 250000,
+      "category": "familia",
+      "chat": "Família (exemplo)"
+    },
+    {
+      "date": "2026-11-02",
+      "payee": "Condomínio Exemplo",
+      "amount_cents": 125000,
+      "category": "moradia",
+      "chat": "Casa"
+    },
+    {
+      "date": "2026-10-28",
+      "payee": "Corretora Fictícia",
+      "amount_cents": 205000,
+      "category": "investimentos",
+      "chat": ""
+    },
+    {
+      "date": "2026-10-22",
+      "payee": "Beltrano Exemplo",
+      "amount_cents": 50000,
+      "category": "transferencia",
+      "chat": "Amigos (exemplo)"
+    },
+    {
+      "date": "2026-10-18",
+      "payee": "Farmácia Modelo",
+      "amount_cents": 15000,
+      "category": "saude",
+      "chat": ""
+    },
+    {
+      "date": "2026-10-12",
+      "payee": "Mercado Exemplo",
+      "amount_cents": 70000,
+      "category": "alimentacao",
+      "chat": ""
+    },
+    {
+      "date": "2026-10-09",
+      "payee": "Loja Imaginária",
+      "amount_cents": 35000,
+      "category": "compras",
+      "chat": ""
+    },
+    {
+      "date": "2026-10-05",
+      "payee": "Escola Modelo",
+      "amount_cents": 250000,
+      "category": "familia",
+      "chat": "Família (exemplo)"
+    },
+    {
+      "date": "2026-10-02",
+      "payee": "Condomínio Exemplo",
+      "amount_cents": 125000,
+      "category": "moradia",
+      "chat": "Casa"
+    },
+    {
+      "date": "2026-09-25",
+      "payee": "Corretora Fictícia",
+      "amount_cents": 205000,
+      "category": "investimentos",
+      "chat": ""
+    },
+    {
+      "date": "2026-09-20",
+      "payee": "Eletricista Fulano",
+      "amount_cents": 35000,
+      "category": "servicos",
+      "chat": "Casa"
+    },
+    {
+      "date": "2026-09-14",
+      "payee": "Mercado Exemplo",
+      "amount_cents": 65000,
+      "category": "alimentacao",
+      "chat": ""
+    },
+    {
+      "date": "2026-09-10",
+      "payee": "Clínica Fictícia",
+      "amount_cents": 40000,
+      "category": "saude",
+      "chat": ""
+    },
+    {
+      "date": "2026-09-05",
+      "payee": "Escola Modelo",
+      "amount_cents": 250000,
+      "category": "familia",
+      "chat": "Família (exemplo)"
+    },
+    {
+      "date": "2026-09-02",
+      "payee": "Condomínio Exemplo",
+      "amount_cents": 125000,
+      "category": "moradia",
+      "chat": "Casa"
+    }
+  ]
+}
